@@ -1,0 +1,391 @@
+
+/* =========================
+   1. GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #D4A017;
+    color: #171717;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   2. NAVIGATION BAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background-color: #D4A017;
+    border-bottom: 1px solid #B88A0C;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #FFFFFF;
+}
+
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+    min-height: 500px;
+    padding: 80px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+
+    background-color: #D4A017;
+    position: relative;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+    min-width: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.intro {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 3.2vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero-content p:not(.intro) {
+    font-size: 16px;
+    max-width: 550px;
+    margin-bottom: 28px;
+}
+
+
+/* =========================
+   4. PROFILE IMAGE
+========================= */
+
+.hero-image {
+    width: 320px;
+    height: 320px;
+
+    object-fit: cover;
+    object-position: center 25%;
+
+    border-radius: 50%;
+    border: 4px solid #171717;
+
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================
+   5. BUTTON
+========================= */
+
+.btn {
+    display: inline-block;
+    background-color: #171717;
+    color: #FFFFFF;
+
+    text-decoration: none;
+    padding: 12px 26px;
+
+    border-radius: 5px;
+    font-weight: 600;
+
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #333333;
+}
+
+
+/* =========================
+   6. COMMON SECTIONS
+========================= */
+
+section:not(.hero) {
+    padding: 70px 7%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    font-weight: 800;
+}
+
+
+/* =========================
+   7. ABOUT SECTION
+========================= */
+
+.about {
+    background-color: #E8C766;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* =========================
+   8. SKILLS SECTION
+   FLEXBOX
+========================= */
+
+.skills {
+    background-color: #D4A017;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: #F5E6B3;
+    padding: 24px 35px;
+
+    border: 1px solid #171717;
+    border-radius: 7px;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   9. PROJECTS SECTION
+   CSS GRID
+========================= */
+
+.projects {
+    background-color: #E8C766;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #F5E6B3;
+    padding: 28px;
+
+    border: 1px solid #171717;
+    border-radius: 8px;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 4px 6px 0px #171717;
+}
+
+.project-card h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.project-card p {
+    font-size: 14px;
+}
+
+
+/* =========================
+   10. CONTACT SECTION
+========================= */
+
+.contact {
+    background-color: #D4A017;
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 22px;
+}
+
+
+/* =========================
+   11. FOOTER
+========================= */
+
+footer {
+    background-color: #171717;
+    color: #FFFFFF;
+
+    text-align: center;
+    padding: 22px;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   12. TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        gap: 25px;
+        padding: 60px 5%;
+    }
+
+    .hero-image {
+        width: 260px;
+        height: 260px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   13. MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 650px) {
+
+    /* Navigation */
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 18px 10px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 16px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+
+    /* Hero section */
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 7%;
+        gap: 30px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p:not(.intro) {
+        font-size: 15px;
+    }
+
+
+    /* Circular profile picture */
+
+    .hero-image {
+        width: 230px;
+        height: 230px;
+        object-fit: cover;
+        object-position: center 25%;
+    }
+
+
+    /* Skills */
+
+    .skills-container {
+        gap: 12px;
+    }
+
+    .skill-card {
+        padding: 15px 22px;
+    }
+
+
+    /* Projects */
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Sections */
+
+    section:not(.hero) {
+        padding: 50px 7%;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+}
